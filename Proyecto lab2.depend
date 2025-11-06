@@ -1,0 +1,1346 @@
+# depslib dependency file v1.0
+1714422369 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1714346199 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\main.cpp
+	<iostream>
+	"productoManager.h"
+
+1714415802 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1714422715 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\productomanager.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"producto.h"
+	"productoManager.h"
+
+1714160210 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+
+1714422409 c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\producto.h
+	"fecha.h"
+
+1714415720 c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\productomanager.h
+	"productoArchivo.h"
+
+1714154916 c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1714408603 c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1714394985 source:c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\fecha.cpp
+	<iostream>
+	"fecha.h"
+
+1714394985 c:\users\usuario\documents\utn\laboratorio 2\proyecto lab2\fecha.h
+
+1716504535 source:c:\users\usuario\documents\github\proyectof\fecha.cpp
+	<iostream>
+	"fecha.h"
+	<ctime>
+
+1714394985 c:\users\usuario\documents\github\proyectof\fecha.h
+
+1718587846 source:c:\users\usuario\documents\github\proyectof\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1717902903 c:\users\usuario\documents\github\proyectof\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1715298543 source:c:\users\usuario\documents\github\proyectof\main.cpp
+	<iostream>
+	"app.h"
+
+1718333196 c:\users\usuario\documents\github\proyectof\productomanager.h
+	"productoArchivo.h"
+	"producto.h"
+
+1716390602 c:\users\usuario\documents\github\proyectof\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1719505173 c:\users\usuario\documents\github\proyectof\producto.h
+	"fecha.h"
+
+1719510466 source:c:\users\usuario\documents\github\proyectof\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1716390602 source:c:\users\usuario\documents\github\proyectof\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1718243666 c:\users\usuario\documents\github\proyectof\app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informes.h"
+
+1719510824 source:c:\users\usuario\documents\github\proyectof\productomanager.cpp
+	<iostream>
+	<cstring>
+	<ctype.h>
+	"funcionesGlobales.h"
+	"productoManager.h"
+	"consultas.h"
+	"listadosProductos.h"
+	"validacion.h"
+
+1718310543 source:c:\users\usuario\documents\github\proyectof\app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1715297419 D
+
+1716491275 source:/home/juli/Documents/UTN/2-Labo2/proyectof/app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1716385557 /home/juli/Documents/UTN/2-Labo2/proyectof/funcionesGlobales.h
+	<iostream>
+	<cstring>
+
+1714861811 /home/juli/Documents/UTN/2-Labo2/proyectof/rlutil.h
+
+1714839494 c:\users\usuario\documents\github\proyectof\rlutil.h
+
+1715006428 24fd671b94be24e8f79d0626baa861acd95b7
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+	"productoManager.h"
+
+1716492936 /home/juli/Documents/UTN/2-Labo2/proyectof/app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informeManager.h"
+
+1716389353 /home/juli/Documents/UTN/2-Labo2/proyectof/productoManager.h
+	"productoArchivo.h"
+
+1716389115 /home/juli/Documents/UTN/2-Labo2/proyectof/productoArchivo.h
+	"producto.h"
+	<cstring>
+
+1716385557 /home/juli/Documents/UTN/2-Labo2/proyectof/producto.h
+	"fecha.h"
+
+1715802206 /home/juli/Documents/UTN/2-Labo2/proyectof/fecha.h
+
+1715802202 source:/home/juli/Documents/UTN/2-Labo2/proyectof/fecha.cpp
+	<iostream>
+	"fecha.h"
+
+1716385557 source:/home/juli/Documents/UTN/2-Labo2/proyectof/funcionesGlobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1716390337 source:/home/juli/Documents/UTN/2-Labo2/proyectof/main.cpp
+	<iostream>
+	"app.h"
+
+1716385557 source:/home/juli/Documents/UTN/2-Labo2/proyectof/producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1716389096 source:/home/juli/Documents/UTN/2-Labo2/proyectof/productoArchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1716491071 source:/home/juli/Documents/UTN/2-Labo2/proyectof/productoManager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"producto.h"
+	"productoManager.h"
+	"consultas.h"
+
+1714883374 h"
+
+1715884078 c:\users\usuario\documents\github\proyectof\consultas.h
+	"productoManager.h"
+
+1718333196 source:c:\users\usuario\documents\github\proyectof\consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1715299078 c:\users\gianf\desktop\utn\labo2\proyectof\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informeRecaudacion.h"
+
+1717540850 c:\users\gianf\desktop\utn\labo2\proyectof\productomanager.h
+	"productoArchivo.h"
+	"producto.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1717540850 c:\users\gianf\desktop\utn\labo2\proyectof\producto.h
+	"fecha.h"
+
+1715299078 c:\users\gianf\desktop\utn\labo2\proyectof\fecha.h
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\fecha.cpp
+	<iostream>
+	"fecha.h"
+	<ctime>
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1717540850 source:c:\users\gianf\desktop\utn\labo2\proyectof\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1716334310 source:c:\users\gianf\desktop\utn\labo2\proyectof\productomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"producto.h"
+	"productoManager.h"
+	"consultas.h"
+
+1715889627 c:\users\gianf\desktop\utn\labo2\proyectof\consultas.h
+	"productoManager.h"
+
+1715903380 source:c:\users\gianf\desktop\utn\labo2\proyectof\main.cpp
+	<iostream>
+	"app.h"
+
+1715294227 c:\users\usuario\documents\github\proyectof\consultasnuevo.h
+	"productoManager.h"
+
+1715299078 c:\users\gianf\desktop\utn\labo2\proyectof\consultasnuevo.h
+	"productoManager.h"
+
+1715300912 source:c:\users\gianf\desktop\utn\labo2\proyectof\consultasnuevo.cpp
+	<iostream>
+	"consultasNuevo.h"
+	"rlutil.h"
+	"funcionesGlobales.h"
+	"productoManager.h"
+
+1715301282 source:/home/juli/Documents/UTN/2-Labo2/proyectof/consultasNuevo.cpp
+	<iostream>
+	"consultasNuevo.h"
+	"rlutil.h"
+	"funcionesGlobales.h"
+	"productoManager.h"
+
+1715297419 /home/juli/Documents/UTN/2-Labo2/proyectof/consultasNuevo.h
+	"productoManager.h"
+
+1716380589 /home/juli/Documents/UTN/2-Labo2/proyectof/consultas.h
+	"productoManager.h"
+
+1715802206 anager.h"
+
+1718216735 source:c:\users\usuario\documents\github\proyectof\proveedor.cpp
+	<iostream>
+	<cstring>
+	"proveedor.h"
+
+1715897661 7e267874ed97dcf35189ce0fc24851198d8bf
+
+1716390602 source:c:\users\usuario\documents\github\proyectof\empleadoarchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1716390602 c:\users\usuario\documents\github\proyectof\empleadoarchivo.h
+	"empleado.h"
+	<cstring>
+
+1718924676 c:\users\usuario\documents\github\proyectof\empleado.h
+	<cstring>
+
+1718924676 source:c:\users\usuario\documents\github\proyectof\empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1718924676 source:c:\users\usuario\documents\github\proyectof\empleadomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+	"validacion.h"
+	<algorithm>
+
+1716390602 c:\users\usuario\documents\github\proyectof\empleadomanager.h
+	"empleadoArchivo.h"
+
+1718248959 c:\users\usuario\documents\github\proyectof\ventamanager.h
+	"listadosVentas.h"
+	"ventaArchivo.h"
+	"productoArchivo.h"
+	"venta.h"
+	"producto.h"
+	"productoManager.h"
+
+1718226820 source:c:\users\usuario\documents\github\proyectof\venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1718226820 c:\users\usuario\documents\github\proyectof\venta.h
+	"fecha.h"
+	"hora.h"
+
+1716393439 c:\users\usuario\documents\github\proyectof\ventaarchivo.h
+	<cstring>
+	"venta.h"
+
+1719512185 source:c:\users\usuario\documents\github\proyectof\ventamanager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+	"productoManager.h"
+	"validacion.h"
+	"venta.h"
+
+1719446855 source:c:\users\usuario\documents\github\proyectof\proveedormanager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+	"validacion.h"
+	<algorithm>
+
+1716762785 c:\users\usuario\documents\github\proyectof\proveedormanager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1716744334 c:\users\usuario\documents\github\proyectof\proveedorarchivo.h
+	<cstring>
+	"proveedor.h"
+
+1718216735 c:\users\usuario\documents\github\proyectof\proveedor.h
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\empleadomanager.h
+	"empleadoArchivo.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\empleadoarchivo.h
+	"empleado.h"
+	<cstring>
+
+1717540850 c:\users\gianf\desktop\utn\labo2\proyectof\empleado.h
+	<cstring>
+
+1717540850 c:\users\gianf\desktop\utn\labo2\proyectof\ventamanager.h
+	"ventaArchivo.h"
+	"productoArchivo.h"
+	"venta.h"
+	"producto.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\ventaarchivo.h
+	<cstring>
+	"venta.h"
+
+1717540850 c:\users\gianf\desktop\utn\labo2\proyectof\venta.h
+	"fecha.h"
+	"hora.h"
+	<vector>
+
+1716940034 c:\users\gianf\desktop\utn\labo2\proyectof\proveedormanager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1716940034 c:\users\gianf\desktop\utn\labo2\proyectof\proveedorarchivo.h
+	<cstring>
+	"proveedor.h"
+
+1716940034 c:\users\gianf\desktop\utn\labo2\proyectof\proveedor.h
+
+1716249721 source:c:\users\gianf\desktop\utn\labo2\proyectof\empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\empleadoarchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1716249721 source:c:\users\gianf\desktop\utn\labo2\proyectof\empleadomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+
+1716940034 source:c:\users\gianf\desktop\utn\labo2\proyectof\proveedor.cpp
+	<iostream>
+	<cstring>
+	"proveedor.h"
+
+1716249721 source:c:\users\gianf\desktop\utn\labo2\proyectof\proveedormanager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+
+1717540850 source:c:\users\gianf\desktop\utn\labo2\proyectof\venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1717540850 source:c:\users\gianf\desktop\utn\labo2\proyectof\ventamanager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1716388654 c:\users\gpantanetti\desktop\utn\proyectof\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informeRecaudacion.h"
+
+1717001934 c:\users\gpantanetti\desktop\utn\proyectof\productomanager.h
+	"productoArchivo.h"
+
+1716390826 c:\users\gpantanetti\desktop\utn\proyectof\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1716388654 c:\users\gpantanetti\desktop\utn\proyectof\producto.h
+	"fecha.h"
+
+1715341291 c:\users\gpantanetti\desktop\utn\proyectof\fecha.h
+
+1716390826 c:\users\gpantanetti\desktop\utn\proyectof\empleadomanager.h
+	"empleadoArchivo.h"
+
+1716390826 c:\users\gpantanetti\desktop\utn\proyectof\empleadoarchivo.h
+	"empleado.h"
+	<cstring>
+
+1716222473 c:\users\gpantanetti\desktop\utn\proyectof\empleado.h
+	<cstring>
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\ventamanager.h
+	"ventaArchivo.h"
+	"venta.h"
+
+1716394821 c:\users\gpantanetti\desktop\utn\proyectof\ventaarchivo.h
+	<cstring>
+	"venta.h"
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\venta.h
+	"fecha.h"
+	"hora.h"
+	<vector>
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\proveedormanager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\proveedorarchivo.h
+	<cstring>
+	"proveedor.h"
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\proveedor.h
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1716222473 c:\users\gpantanetti\desktop\utn\proyectof\consultas.h
+	"productoManager.h"
+
+1716222473 source:c:\users\gpantanetti\desktop\utn\proyectof\empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1716390826 source:c:\users\gpantanetti\desktop\utn\proyectof\empleadoarchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\empleadomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\fecha.cpp
+	<iostream>
+	"fecha.h"
+	<ctime>
+
+1715341291 source:c:\users\gpantanetti\desktop\utn\proyectof\main.cpp
+	<iostream>
+	"app.h"
+
+1716388654 source:c:\users\gpantanetti\desktop\utn\proyectof\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1716390826 source:c:\users\gpantanetti\desktop\utn\proyectof\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1717071461 source:c:\users\gpantanetti\desktop\utn\proyectof\productomanager.cpp
+	<iostream>
+	<cstring>
+	<ctype.h>
+	"funcionesGlobales.h"
+	"producto.h"
+	"productoManager.h"
+	"consultas.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\proveedor.cpp
+	<iostream>
+	<cstring>
+	"proveedor.h"
+
+1716982128 source:c:\users\gpantanetti\desktop\utn\proyectof\proveedormanager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\ventamanager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1718587846 source:c:\users\usuario\documents\github\proyectof\ventaarchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
+1718334202 source:c:\users\usuario\documents\github\proyectof\consultasventas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1716426562 c:\users\usuario\documents\github\proyectof\consultasventas.h
+	"ventaManager.h"
+
+1716389633 /home/juli/Documents/UTN/2-Labo2/proyectof/empleadoManager.h
+	"empleadoArchivo.h"
+
+1716388689 /home/juli/Documents/UTN/2-Labo2/proyectof/empleadoArchivo.h
+	"empleado.h"
+	<cstring>
+
+1716380589 /home/juli/Documents/UTN/2-Labo2/proyectof/empleado.h
+	<cstring>
+
+1716482864 /home/juli/Documents/UTN/2-Labo2/proyectof/ventaManager.h
+	"ventaArchivo.h"
+	"venta.h"
+
+1716391156 /home/juli/Documents/UTN/2-Labo2/proyectof/ventaArchivo.h
+	<cstring>
+	"venta.h"
+
+1715985644 /home/juli/Documents/UTN/2-Labo2/proyectof/venta.h
+	"fecha.h"
+
+1716390302 /home/juli/Documents/UTN/2-Labo2/proyectof/proveedorManager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1716390365 /home/juli/Documents/UTN/2-Labo2/proyectof/proveedorArchivo.h
+	<cstring>
+	"proveedor.h"
+
+1716385557 /home/juli/Documents/UTN/2-Labo2/proyectof/proveedor.h
+
+1716491353 source:/home/juli/Documents/UTN/2-Labo2/proyectof/consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1716490946 source:/home/juli/Documents/UTN/2-Labo2/proyectof/consultasVentas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1716471082 /home/juli/Documents/UTN/2-Labo2/proyectof/consultasVentas.h
+	"ventaManager.h"
+
+1715983566 source:/home/juli/Documents/UTN/2-Labo2/proyectof/empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1716388982 source:/home/juli/Documents/UTN/2-Labo2/proyectof/empleadoArchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1716491587 source:/home/juli/Documents/UTN/2-Labo2/proyectof/empleadoManager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+
+1716385557 source:/home/juli/Documents/UTN/2-Labo2/proyectof/proveedor.cpp
+	<iostream>
+	"proveedor.h"
+	"funcionesGlobales.h"
+	<cstring>
+
+1716491500 source:/home/juli/Documents/UTN/2-Labo2/proyectof/proveedorManager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+
+1716391040 source:/home/juli/Documents/UTN/2-Labo2/proyectof/venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1716391169 source:/home/juli/Documents/UTN/2-Labo2/proyectof/ventaArchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
+1716490934 source:/home/juli/Documents/UTN/2-Labo2/proyectof/ventaManager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+
+1716493096 /home/juli/Documents/UTN/2-Labo2/proyectof/informeManager.h
+
+1716499734 c:\users\usuario\documents\github\proyectof\informe.h
+	"fecha.h"
+
+1718331905 c:\users\usuario\documents\github\proyectof\informerecaudacion.h
+	"fecha.h"
+	"ventaManager.h"
+	"ventaArchivo.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"empleadoArchivo.h"
+
+1716508247 c:\users\usuario\documents\github\proyectof\hora.h
+
+1716508627 source:c:\users\usuario\documents\github\proyectof\hora.cpp
+	<iostream>
+	"hora.h"
+	<ctime>
+
+1716744379 source:c:\users\usuario\documents\github\proyectof\proveedorarchivo.cpp
+	<iostream>
+	"proveedorArchivo.h"
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\hora.h
+
+1716894715 c:\users\gpantanetti\desktop\utn\proyectof\informerecaudacion.h
+	"fecha.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\consultasventas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1716463933 c:\users\gpantanetti\desktop\utn\proyectof\consultasventas.h
+	"ventaManager.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\hora.cpp
+	<iostream>
+	"hora.h"
+	<ctime>
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\proveedorarchivo.cpp
+	<iostream>
+	"proveedorArchivo.h"
+
+1716894715 source:c:\users\gpantanetti\desktop\utn\proyectof\ventaarchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\hora.h
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\informerecaudacion.h
+	"fecha.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\consultasventas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1716593344 c:\users\gianf\desktop\utn\labo2\proyectof\consultasventas.h
+	"ventaManager.h"
+
+1716593344 source:c:\users\gianf\desktop\utn\labo2\proyectof\hora.cpp
+	<iostream>
+	"hora.h"
+	<ctime>
+
+1716940034 source:c:\users\gianf\desktop\utn\labo2\proyectof\proveedorarchivo.cpp
+	<iostream>
+	"proveedorArchivo.h"
+
+1717106606 source:c:\users\gianf\desktop\utn\labo2\proyectof\ventaarchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
+1719446855 source:c:\users\usuario\documents\github\proyectof\informerecaudacion.cpp
+	<iostream>
+	"fecha.h"
+	"informeRecaudacion.h"
+	"funcionesGlobales.h"
+
+1719445542 source:c:\users\usuario\documents\github\proyectof\informes.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"informes.h"
+
+1718233531 c:\users\usuario\documents\github\proyectof\informes.h
+	"informeRecaudacion.h"
+	"informeStock.h"
+
+1718230803 c:\users\usuario\documents\github\proyectof\informestock.h
+
+1718236193 source:c:\users\usuario\documents\github\proyectof\informestock.cpp
+	<iostream>
+	"informeStock.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"producto.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1718237251 source:c:\users\usuario\documents\github\proyectof\listados.cpp
+	<iostream>
+	"listados.h"
+	"funcionesGlobales.h"
+
+1718237716 c:\users\usuario\documents\github\proyectof\listados.h
+
+1719359597 source:c:\users\usuario\documents\github\proyectof\listadosventas.cpp
+	<iostream>
+	"listadosVentas.h"
+
+1718243795 c:\users\usuario\documents\github\proyectof\listadosventas.h
+	"funcionesGlobales.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"ventaManager.h"
+
+1719505173 source:c:\users\usuario\documents\github\proyectof\listadosproductos.cpp
+	<iostream>
+	"listadosProductos.h"
+
+1718762564 c:\users\usuario\documents\github\proyectof\listadosproductos.h
+	"producto.h"
+	"productoManager.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1719271763 c:\users\usuario\documents\github\proyectof\validacion.h
+	"fecha.h"
+
+1719522037 source:c:\users\usuario\documents\github\proyectof\validacion.cpp
+	<iostream>
+	<cstring>
+	<ctime>
+	"empleadoArchivo.h"
+	"ventaArchivo.h"
+	"validacion.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informes.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\productomanager.h
+	"productoArchivo.h"
+	"producto.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\producto.h
+	"fecha.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\fecha.h
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\empleadomanager.h
+	"empleadoArchivo.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\empleadoarchivo.h
+	"empleado.h"
+	<cstring>
+
+1718914175 c:\users\gianf\onedrive\desktop\proyectof\empleado.h
+	<cstring>
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\ventamanager.h
+	"listadosVentas.h"
+	"ventaArchivo.h"
+	"productoArchivo.h"
+	"venta.h"
+	"producto.h"
+	"productoManager.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\listadosventas.h
+	"funcionesGlobales.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"ventaManager.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\venta.h
+	"fecha.h"
+	"hora.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\hora.h
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\ventaarchivo.h
+	<cstring>
+	"venta.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\proveedormanager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\proveedorarchivo.h
+	<cstring>
+	"proveedor.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\proveedor.h
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\informes.h
+	"informeRecaudacion.h"
+	"informeStock.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\informerecaudacion.h
+	"fecha.h"
+	"ventaManager.h"
+	"ventaArchivo.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"empleadoArchivo.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\informestock.h
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\consultas.h
+	"productoManager.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\consultasventas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\consultasventas.h
+	"ventaManager.h"
+
+1718914151 source:c:\users\gianf\onedrive\desktop\proyectof\empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\empleadoarchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1718914220 source:c:\users\gianf\onedrive\desktop\proyectof\empleadomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+	"validacion.h"
+	<algorithm>
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\fecha.cpp
+	<iostream>
+	"fecha.h"
+	<ctime>
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\hora.cpp
+	<iostream>
+	"hora.h"
+	<ctime>
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\informerecaudacion.cpp
+	<iostream>
+	"fecha.h"
+	"informeRecaudacion.h"
+	"funcionesGlobales.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\informes.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"informes.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\informestock.cpp
+	<iostream>
+	"informeStock.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"producto.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\listadosproductos.cpp
+	<iostream>
+	"listadosProductos.h"
+
+1718910697 c:\users\gianf\onedrive\desktop\proyectof\listadosproductos.h
+	"producto.h"
+	"productoManager.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\listadosventas.cpp
+	<iostream>
+	"listadosVentas.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\main.cpp
+	<iostream>
+	"app.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\productomanager.cpp
+	<iostream>
+	<cstring>
+	<ctype.h>
+	"funcionesGlobales.h"
+	"productoManager.h"
+	"consultas.h"
+	"listadosProductos.h"
+	"validacion.h"
+
+1718911749 c:\users\gianf\onedrive\desktop\proyectof\validacion.h
+	"fecha.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\proveedor.cpp
+	<iostream>
+	<cstring>
+	"proveedor.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\proveedorarchivo.cpp
+	<iostream>
+	"proveedorArchivo.h"
+
+1718911791 source:c:\users\gianf\onedrive\desktop\proyectof\proveedormanager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+	"validacion.h"
+	<algorithm>
+
+1718911567 source:c:\users\gianf\onedrive\desktop\proyectof\validacion.cpp
+	<iostream>
+	<cstring>
+	"validacion.h"
+	<ctime>
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\ventaarchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
+1718910697 source:c:\users\gianf\onedrive\desktop\proyectof\ventamanager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+	"productoManager.h"
+	"venta.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\app.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"app.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\funcionesglobales.h
+	<iostream>
+	<cstring>
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\app.h
+	"productoManager.h"
+	"empleadoManager.h"
+	"ventaManager.h"
+	"proveedorManager.h"
+	"informes.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\productomanager.h
+	"productoArchivo.h"
+	"producto.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\productoarchivo.h
+	"producto.h"
+	<cstring>
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\producto.h
+	"fecha.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\fecha.h
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\empleadomanager.h
+	"empleadoArchivo.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\empleadoarchivo.h
+	"empleado.h"
+	<cstring>
+
+1719514925 c:\users\gian\desktop\utn\labo2\proyectof\empleado.h
+	<cstring>
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\ventamanager.h
+	"listadosVentas.h"
+	"ventaArchivo.h"
+	"productoArchivo.h"
+	"venta.h"
+	"producto.h"
+	"productoManager.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\listadosventas.h
+	"funcionesGlobales.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"ventaManager.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\venta.h
+	"fecha.h"
+	"hora.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\hora.h
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\ventaarchivo.h
+	<cstring>
+	"venta.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\proveedormanager.h
+	"proveedorArchivo.h"
+	"proveedor.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\proveedorarchivo.h
+	<cstring>
+	"proveedor.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\proveedor.h
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\informes.h
+	"informeRecaudacion.h"
+	"informeStock.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\informerecaudacion.h
+	"fecha.h"
+	"ventaManager.h"
+	"ventaArchivo.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"empleadoArchivo.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\informestock.h
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\consultas.cpp
+	<iostream>
+	"consultas.h"
+	"funcionesGlobales.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\consultas.h
+	"productoManager.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\consultasventas.cpp
+	<iostream>
+	"consultasVentas.h"
+	"funcionesGlobales.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\consultasventas.h
+	"ventaManager.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\empleado.cpp
+	<iostream>
+	"empleado.h"
+	"funcionesGlobales.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\empleadoarchivo.cpp
+	<iostream>
+	"empleadoArchivo.h"
+	"empleado.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\empleadomanager.cpp
+	<iostream>
+	<cstring>
+	"funcionesGlobales.h"
+	"empleado.h"
+	"empleadoManager.h"
+	"consultas.h"
+	"validacion.h"
+	<algorithm>
+
+1719514925 c:\users\gian\desktop\utn\labo2\proyectof\validacion.h
+	"fecha.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\fecha.cpp
+	<iostream>
+	"fecha.h"
+	<ctime>
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\funcionesglobales.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	<iostream>
+	<cstdlib>
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\hora.cpp
+	<iostream>
+	"hora.h"
+	<ctime>
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\informerecaudacion.cpp
+	<iostream>
+	"fecha.h"
+	"informeRecaudacion.h"
+	"funcionesGlobales.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\informes.cpp
+	<iostream>
+	"funcionesGlobales.h"
+	"informes.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\informestock.cpp
+	<iostream>
+	"informeStock.h"
+	"venta.h"
+	"ventaArchivo.h"
+	"producto.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\listadosproductos.cpp
+	<iostream>
+	"listadosProductos.h"
+
+1718420190 c:\users\gian\desktop\utn\labo2\proyectof\listadosproductos.h
+	"producto.h"
+	"productoManager.h"
+	"productoArchivo.h"
+	"funcionesGlobales.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\listadosventas.cpp
+	<iostream>
+	"listadosVentas.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\main.cpp
+	<iostream>
+	"app.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\producto.cpp
+	<iostream>
+	"producto.h"
+	"funcionesGlobales.h"
+	"fecha.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\productoarchivo.cpp
+	<iostream>
+	"productoArchivo.h"
+	"producto.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\productomanager.cpp
+	<iostream>
+	<cstring>
+	<ctype.h>
+	"funcionesGlobales.h"
+	"productoManager.h"
+	"consultas.h"
+	"listadosProductos.h"
+	"validacion.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\proveedor.cpp
+	<iostream>
+	<cstring>
+	"proveedor.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\proveedorarchivo.cpp
+	<iostream>
+	"proveedorArchivo.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\proveedormanager.cpp
+	<iostream>
+	"proveedorManager.h"
+	"funcionesGlobales.h"
+	"validacion.h"
+	<algorithm>
+
+1719515702 source:c:\users\gian\desktop\utn\labo2\proyectof\validacion.cpp
+	<iostream>
+	<cstring>
+	<ctime>
+	"empleadoArchivo.h"
+	"ventaArchivo.h"
+	"validacion.h"
+
+1718420190 source:c:\users\gian\desktop\utn\labo2\proyectof\venta.cpp
+	<iostream>
+	"venta.h"
+	"funcionesGlobales.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\ventamanager.cpp
+	<iostream>
+	"ventaManager.h"
+	"funcionesGlobales.h"
+	"consultasVentas.h"
+	"productoManager.h"
+	"validacion.h"
+	"venta.h"
+
+1719514925 source:c:\users\gian\desktop\utn\labo2\proyectof\ventaarchivo.cpp
+	<iostream>
+	"ventaArchivo.h"
+	"venta.h"
+
